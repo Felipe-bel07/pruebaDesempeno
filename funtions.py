@@ -88,6 +88,25 @@ def update_student(students, name, new_name = None, new_age = None, new_program 
     
 
 
+    if student_update is None:
+        return
+
+    if new_name is not None:
+        student_update["name"] = new_name
+    
+    if new_age is not None:
+        student_update["age"] = new_age
+        
+    if new_program is not None: 
+        student_update["program"] = new_program
+        
+    if new_status is not None:
+        student_update["status"] = new_status
+
+    print("Product updated successfully.")
+    
+
+
 def delete_student(students, name):
     """
     Deletes a student from the database.
