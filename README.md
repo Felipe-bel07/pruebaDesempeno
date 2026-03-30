@@ -29,16 +29,5 @@ It is simple, user-friendly, and designed for small database management.
 
 ---
 
-## Example on how to use
-
-**Adding a student:**
- ![alt text](image.png)
-- Enter the option you want to select
-![alt text](image-1.png)
-- Enter the student information
-
-
----
-
 ## Author
 Andres Beltran
